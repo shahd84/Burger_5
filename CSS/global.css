@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Barlow Condensed", sans-serif;
+    text-transform: capitalize;
+    
+
+}
+html{
+    scroll-behavior: smooth;
+}
+/* here place height of body */
+.container{
+    width: 85%;
+    margin: auto;
+    overflow: auto;
+
+}
+.float-left{
+    float: left;
+}
+.float-right{
+    float: right;
+}
+section{
+    padding: 40px 0px;}
+.title{
+    text-align: center;
+}
+.title h2{
+    text-align: center;;
+    font-size: 40px;
+  margin-bottom: 30px;
+ }
